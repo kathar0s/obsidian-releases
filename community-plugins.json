@@ -33724,5 +33724,12 @@
     "author": "Hyunyoung Park",
     "description": "Page-style reading and navigation for Obsidian. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lugglory/pagemode"
+  },
+  {
+    "id": "encoding-autofix",
+    "name": "Encoding Auto-Fix",
+    "author": "kathar0s",
+    "description": "Detects non-UTF-8 files (UTF-16/BOM, EUC-KR/CP949) on creation and rewrites them as clean UTF-8, preventing Korean/CJK corruption.",
+    "repo": "kathar0s/obsidian-encoding-autofix"
   }
 ]
