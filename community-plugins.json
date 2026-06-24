@@ -35411,5 +35411,12 @@
     "author": "10ishq",
     "description": "Search the web with Exa AI-native search and insert results directly into your notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "exa-labs/obsidian-exa-search"
+  },
+  {
+    "id": "hwp-to-pdf",
+    "name": "HWP to PDF",
+    "author": "kathar0s",
+    "description": "Convert HWP/HWPX files to PDF and Markdown offline via WebAssembly.",
+    "repo": "kathar0s/obsidian-hwp-to-pdf"
   }
 ]
